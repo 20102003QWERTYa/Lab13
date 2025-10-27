@@ -1,0 +1,17 @@
+{
+    "name": "lab13/lab-composer",
+    "autoload": {
+        "psr-4": {
+            "LabComposer\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "20102003QWERTYa",
+            "email": "meridamaksym2@gmail.com"
+        }
+    ],
+    "require": {
+        "nesbot/carbon": "^3.10"
+    }
+}
